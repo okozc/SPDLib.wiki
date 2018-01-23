@@ -1,10 +1,3 @@
 # Welcome to the SPDLib wiki!
 
-## SPDLib USAGE:
-
-### Designer
-Either use Visual Studio Designer or via code.
-
-Constructor
- 
-`Dim DesignerControl1 as New DesignerControl`
+![Designer](https://ibb.co/cADxBw][img]https://preview.ibb.co/k9cePG/SPDLib.png)
